@@ -15,7 +15,7 @@ public class EmployeeManagement {
 	static PreparedStatement pstmt;
 	static String url = "jdbc:mysql://localhost:3306/shiva";
 	static String user = "root";
-	static String pass = "Shiva07";
+	static String pass = "password";
 	public static void main(String[] args) {
 		try {
 			Scanner sc = new Scanner(System.in);
